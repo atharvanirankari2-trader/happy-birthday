@@ -18,8 +18,18 @@ body {
     min-height: 100vh;
     padding: 25px 15px;
     font-family: Arial, sans-serif;
-    color: white;
-    background: linear-gradient(160deg, #160b35, #702c78, #ed709d);
+    color: #27172f;
+
+    background: linear-gradient(
+        to bottom,
+        #f02f82 0%,
+        #e767b6 25%,
+        #a172ad 50%,
+        #6f87b6 75%,
+        #00c2db 100%
+    );
+
+    background-attachment: fixed;
 }
 
 .container {
@@ -31,46 +41,92 @@ body {
 h1 {
     font-size: 30px;
     margin: 30px 0 12px;
-    color: #ffd1e9;
+    color: #35102f;
+    font-weight: 900;
+    text-shadow: 0 2px 5px #ffffff70;
 }
 
 .subtitle {
     margin-bottom: 30px;
     line-height: 1.6;
+    color: #35142f;
+    font-weight: 900;
+    text-shadow: 0 1px 4px #ffffff80;
+}
+
+h2 {
+    color: #37152f;
+    margin: 25px 0;
+    font-weight: 900;
+    text-shadow: 0 2px 5px #ffffff80;
 }
 
 .shayari-card {
     margin: 20px 0;
     padding: 25px 18px;
-    background: #ffffff20;
-    border: 1px solid #ffffff50;
+
+    background: rgba(255, 255, 255, 0.48);
+    border: 1px solid rgba(255, 255, 255, 0.8);
     border-radius: 20px;
+
     line-height: 2;
     font-size: 17px;
-    box-shadow: 0 5px 20px #00000015;
-}
+    color: #24152b;
+    font-weight: 800;
 
-.shayari-card h2 {
-    color: #ffd1e9;
-    margin-bottom: 15px;
+    text-shadow: 0 1px 2px rgba(255,255,255,0.5);
+
+    box-shadow: 0 6px 22px rgba(40, 15, 45, 0.2);
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
 }
 
 .back {
     display: inline-block;
-    margin: 20px 0;
+    margin: 12px 0;
     padding: 14px 25px;
+
     border-radius: 30px;
-    background: white;
-    color: #a02c75;
+    background: #ffe0ef;
+    color: #42143c;
+
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 900;
+    border: 1px solid #ffffff;
+    box-shadow: 0 4px 12px #32132d40;
+    transition: 0.3s;
+}
+
+.next {
+    display: inline-block;
+    margin: 30px 0 10px;
+    padding: 15px 23px;
+
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ffe0ef, #dedbff);
+    color: #40153b;
+
+    text-decoration: none;
+    font-weight: 900;
+
+    border: 1px solid #ffffff;
+    box-shadow: 0 5px 18px rgba(40, 15, 45, 0.25);
+    transition: 0.3s;
+}
+
+.back:hover, .next:hover {
+    transform: translateY(-3px);
 }
 
 .footer {
     padding: 20px 0;
     font-size: 13px;
-    color: #ffd6ec;
+    color: #35152f;
+    font-weight: 900;
+    text-shadow: 0 1px 4px #ffffff80;
 }
+
 </style>
 </head>
 
@@ -81,29 +137,57 @@ h1 {
     <h1>Some Words For You 💌</h1>
 
     <p class="subtitle">
-        A few words, straight from the heart... 💗
+        MERI THODI SI ZUBAANI, SEEDHA MERE DIL SE... 💗
     </p>
 
+    <h2>🌷 SHURUAAT TERE JULFON SE 🌷</h2>
+
     <div class="shayari-card">
-        <h2>Shayari No. 1 🌷</h2>
         <p>
-            Yahan apni pehli shayari likhna... ❤️
+        Kar sake jo muqabla teri saadgi ka...🧿<br>
+        Chaand ka bhi aisa haal kahaan...🌕<br><br>
+
+        Har phool ki qismat achi hoti h, MAGAR...🌹<br>
+        Har phool ke naseeb mein tere baal kahaan...💘🌷
         </p>
     </div>
 
     <div class="shayari-card">
-        <h2>Shayari No. 2 🧿</h2>
         <p>
-            Yahan apni doosri shayari likhna... ✨
+        Pyaari si tu...🌷<br>
+        Tere upr saada sa libaas...😍<br>
+        Tehzeeb jhalakti h CHAALO mein...😌<br>
+        Hamse poocho nah...☝️😁<br>
+        Ham btayenge...😏<br>
+        Kaisi lgti h khule BAALO mein...💘
         </p>
     </div>
 
     <div class="shayari-card">
-        <h2>Shayari No. 3 💗</h2>
         <p>
-            Yahan apni teesri shayari likhna... 🌸
+        Mai kahi logo ke zehen m khatak rha hoon...😌<br>
+        Apni talaash me dar-dar bhatak rha hoon...👀<br>
+        Or mohtarma apne baal baandh le jra...🫶<br>
+        K...mohtarma apne baal baandh le jra...🌷<br>
+        Mai apne Sher me baar baar atak rha hoon...💘😁
         </p>
     </div>
+
+    <div class="shayari-card">
+        <p>
+        Mai ladka shareef hoon lekin...☝️<br>
+        Tum fir bhi ujaala kro...😌<br>
+        Jaan kachhi umr h khud ko sambhala kro...🫂<br>
+        Or agr chahte ho SALAAMATI apne is aashiq ki toh fir...💘<br>
+        Ye thode se zulf yuu bahar na nikaala kro...🥹❤️‍🔥
+        </p>
+    </div>
+
+    <a href="nextpage.html" class="next">
+        A Little More, Just For You 💗 →
+    </a>
+
+    <br>
 
     <a href="memories.html" class="back">
         ← Back to Memories ❤️
