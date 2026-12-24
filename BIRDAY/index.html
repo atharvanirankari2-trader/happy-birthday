@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday ❤️</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #160b35, #702c78, #ed709d);
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    overflow-x: hidden;
+}
+
+.phone {
+    width: 100%;
+    max-width: 390px;
+    min-height: 680px;
+    border: 2px solid rgba(255,255,255,0.3);
+    border-radius: 30px;
+    padding: 35px 22px;
+    text-align: center;
+    background: rgba(255,255,255,0.10);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+    position: relative;
+    z-index: 1;
+}
+
+.top {
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+    color: #ffd6ec;
+}
+
+.cake {
+    font-size: 90px;
+    margin-bottom: 25px;
+    animation: bounce 2s infinite;
+}
+
+h1 {
+    font-size: 35px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px pink;
+}
+
+.name {
+    color: #ffd1e9;
+}
+
+.message {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 20px 0 30px;
+    color: #ffe9f4;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #a02c75;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px pink;
+}
+
+/* SURPRISE MESSAGE */
+
+#surprise {
+    display: none;
+    margin-top: 30px;
+    font-size: 21px;
+    line-height: 1.7;
+    color: #fff0f7;
+    text-shadow: 0 0 15px pink;
+}
+
+#surprise.show {
+    display: block;
+    animation: reveal 1s ease;
+}
+
+/* LOVE BUTTON */
+
+.love-btn {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 17px 10px;
+    background: linear-gradient(45deg, #ff6b9d, #ffb6d5);
+    color: #641344;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 30px;
+    box-shadow: 0 0 20px #ff8fbd;
+    transition: 0.3s;
+}
+
+.love-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px pink;
+}
+
+/* FOOTER */
+
+.footer {
+    margin-top: 35px;
+    font-size: 13px;
+    color: #ffd6ec;
+}
+
+/* FLOWER RAIN */
+
+.flower {
+    position: fixed;
+    top: -50px;
+    z-index: 9999;
+    pointer-events: none;
+    animation: flowerFall linear forwards;
+}
+
+@keyframes flowerFall {
+    0% {
+        transform: translateY(-10vh) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* OTHER ANIMATIONS */
+
+@keyframes bounce {
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (max-height: 740px) {
+    .phone {
+        min-height: auto;
+        padding: 25px 20px;
+    }
+
+    .top {
+        margin-bottom: 25px;
+    }
+    
+    .footer {
+        margin-top: 25px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cake {
+        animation: none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+
+    <div class="top">
+        A SPECIAL DAY ✨
+    </div>
+
+    <div class="cake">
+        🎂
+    </div>
+
+    <h1>
+        Happy Birthday
+        <br>
+        <span class="name">Beautiful! ❤️</span>
+    </h1>
+
+    <p class="message">
+        Today is all about you!
+        May your day be filled with happiness,
+        endless smiles and beautiful memories.
+    </p>
+
+    <button id="surpriseBtn" onclick="surprise()">
+        Open Your Surprise 🎁
+    </button>
+
+    <div id="surprise">
+
+        🎉 SURPRISE! 🎉
+
+        <br>
+
+        You are one of a kind!
+
+        <br>
+
+        Keep shining always ❤️
+
+        <br><br>
+
+        🌸 🌷 🌸
+
+    </div>
+
+    <a href="memories.html" class="love-btn">
+
+        TAP HERE WITH LOVE ❤️
+
+    </a>
+
+    <div class="footer">
+
+        MADE WITH ❤️ JUST FOR YOU
+
+    </div>
+
+</div>
+
+<script>
+
+let alreadyOpened = false;
+
+function surprise() {
+
+    if (alreadyOpened) return;
+
+    alreadyOpened = true;
+
+    document.getElementById("surprise").classList.add("show");
+
+    document.getElementById("surpriseBtn").innerText =
+        "Surprise Opened! ❤️";
+
+    const flowers = [
+        "🌸", "🌺", "🌷", "💮", "🌼", "🌻"
+    ];
+
+    for (let i = 0; i < 100; i++) {
+
+        let flower = document.createElement("div");
+
+        flower.className = "flower";
+
+        flower.innerHTML =
+            flowers[Math.floor(Math.random() * flowers.length)];
+
+        flower.style.left = Math.random() * 100 + "vw";
+
+        flower.style.fontSize =
+            (20 + Math.random() * 25) + "px";
+
+        flower.style.animationDuration =
+            (3 + Math.random() * 4) + "s";
+
+        flower.style.animationDelay =
+            Math.random() * 2 + "s";
+
+        document.body.appendChild(flower);
+
+        setTimeout(() => {
+            flower.remove();
+        }, 9000);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
